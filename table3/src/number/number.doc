@@ -1,0 +1,21 @@
+
+    En TypeScript, comme en JavaScript, le type number est utilisé pour représenter les valeurs
+    numériques. Cela inclut à la fois les nombres entiers et les nombres à virgule flottante. Tous
+    les nombres sont stockés en interne sous forme de nombres à virgule flottante double
+    précision (64 bits) [1].
+
+Caractéristiques:
+        Précision: Les nombres en TypeScript sont des nombres à virgule flottante, ce qui
+        signifie qu'ils peuvent représenter des valeurs décimales. Ils ne sont pas des entiers
+        distincts comme dans certains autres langages de programmation.
+        Représentations: Les nombres peuvent être exprimés en différentes bases: décimal
+        (base 10), hexadécimal (préfixe 0x ), octal (préfixe 0o ) et binaire (préfixe 0b ).
+        Valeurs spéciales: Le type number inclut également des valeurs spéciales comme
+        NaN (Not-a-Number) et Infinity (Infini positif ou négatif).
+
+NotaBéné:
+        Il est important de noter la distinction entre number (en minuscules) et Number (avec une
+        majuscule). number est le type primitif de TypeScript, tandis que Number est l'objet
+        wrapper JavaScript pour les nombres. Il est fortement recommandé d'utiliser le type
+        primitif number pour la plupart des cas, car l'utilisation de l'objet Number peut entraîner
+        des comportements inattendus et des problèmes de typage [2].

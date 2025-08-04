@@ -1,0 +1,23 @@
+Les énumérations, ou enum s, sont une fonctionnalité ajoutée par TypeScript qui permet de
+définir un ensemble de constantes nommées. Elles sont utiles lorsque vous avez un
+ensemble de valeurs qui sont étroitement liées et qui ont un sens sémantique.
+Utile pour représenter des états, rôles, catégories, etc.
+
+
+TYPE: On distiingue 2 types de Enums
+            Enums numériques:Par défaut, les enums sont basés sur des nombres. 
+            Le premier membre est initialisé à
+            0 , et les membres suivants sont auto-incrémentés.
+            Enums hétérogénes:c'est un mélange des chaînes et des nombres dans la même énumération,
+            mais ce n'est généralement pas recommandé pour des raisons de clarté.
+
+Avantages des Enums:
+            Lisibilité: Rend le code plus lisible en utilisant des noms significatifs au lieu de
+            nombres ou de chaînes "magiques".
+            Sécurité de type: Empêche l'utilisation de valeurs non valides en limitant les options
+            à un ensemble prédéfini.
+            Auto-complétion: Les IDE peuvent fournir une auto-complétion pour les membres de
+            l'enum.
+
+
+            

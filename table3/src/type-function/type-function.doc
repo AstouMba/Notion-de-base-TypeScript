@@ -1,0 +1,9 @@
+
+
+Définition du type de fonction:
+        Le moyen le plus simple de décrire une fonction est avec une expression de type de
+        fonction.
+        Le type FUNCTION en TypeScript décrit la signature d'une
+        fonction, y compris ses paramètres et son type de retour,
+        garantissant une utilisation cohérente et sûre des types,
+        de documenter le code plus clairement.

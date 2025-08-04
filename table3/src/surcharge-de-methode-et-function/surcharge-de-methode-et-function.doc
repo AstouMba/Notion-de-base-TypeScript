@@ -1,0 +1,24 @@
+Surcharge de méthode et fonction:
+
+        La surcharge de fonction est une fonctionnalité de TypeScript qui permet de définir une
+        fonction qui accepte différents types d'arguments ou un nombre différent d'arguments,
+        tout en ayant le même nom. Cela permet d'avoir plusieurs signatures pour une seule
+        implémentation de fonction.
+
+        Lorsque vous écrivez une fonction surchargée, vous devez toujours avoir deux ou plusieurs
+        signatures au-dessus de l'implémentation de la fonction. La signature d'implémentation
+        doit être compatible avec toutes les signatures de surcharge.
+
+
+SYNTAXE:
+        function nomFonction(param: Type): Retour;
+        function nomFonction(param1: Type1, param2: Type2): Retour;
+        // Implémentation
+        function nomFonction(param1: any, param2?: any): any {
+        // logique interne
+        }
+
+IMPORTANT:
+        Il est important de noter que la surcharge de fonction en TypeScript est une fonctionnalité
+        au moment de la compilation qui aide à la vérification des types. Au moment de
+        l'exécution, il n'y a qu'une seule implémentation de la fonction [7].

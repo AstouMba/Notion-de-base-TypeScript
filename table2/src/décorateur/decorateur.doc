@@ -1,0 +1,37 @@
+ 1. Qu’est-ce qu’un décorateur ?
+    Un décorateur est une fonction spéciale qu’on utilise pour ajouter automatiquement du comportement à une classe, 
+    une méthode, une propriété ou un paramètre sans modifier directement le code d’origine.
+
+    C’est comme un "costume magique" qu’on enfile sur une classe ou une méthode pour lui ajouter des super-pouvoirs .
+
+ 2. Prérequis pour activer les décorateurs
+    Dans tsconfig.json, il faut activer deux options :
+        {
+        "experimentalDecorators": true,
+        "emitDecoratorMetadata": true
+        }
+
+            a:"experimentalDecorators": true,
+                Rôle :
+                    Active la syntaxe des décorateurs (@decorateur) dans TypeScript.
+                Pourquoi ?
+                    Les décorateurs sont encore une fonctionnalité expérimentale du langage JavaScript (issue de la future norme ECMAScript),
+                    donc TypeScript te demande de l’activer explicitement.
+
+            b:"emitDecoratorMetadata": true
+                Rôle :
+                    Permet à TypeScript de générer des métadonnées de type à la compilation, 
+                    que les décorateurs peuvent exploiter (utile avec reflect-metadata).
+                 Utilité :
+                    Indispensable pour les frameworks comme NestJS ou TypeORM qui utilisent la réflexion 
+                    pour deviner les types d’attributs, de paramètres ou de méthodes.
+
+
+  3. Syntaxe de base
+        function MonDecorateur(constructor: Function) {
+        console.log("Décorateur exécuté pour :", constructor.name);
+        }
+
+        @MonDecorateur
+        class MaClasse {}
+

@@ -1,0 +1,14 @@
+Qu’est-ce que .map() ?
+    map() est une méthode d’un tableau qui permet de transformer chaque élément
+    du tableau original en un nouveau tableau sans le modifier.
+
+Syntaxe de base :
+    const nouveauTableau = tableauOriginal.map((element, index) => {
+    return transformation;
+    });
+
+
+La méthode .map() permet de
+ *créer un nouveau tableau à partir d’un tableau existant 
+ *en appliquant une transformation à chaque élément.
+C’est très utile pour afficher des listes, modifier des objets, calculer des valeurs, etc.

@@ -1,0 +1,31 @@
+Le type never en TypeScript représente le type des valeurs qui n'arrivent jamais. Il est
+utilisé pour indiquer que certaines fonctions ne retourneront jamais de valeur, ou que
+certaines variables ne pourront jamais atteindre une certaine valeur.
+
+Caractéristiques:
+        Non-retour: 
+                Une fonction qui ne retourne jamais (par exemple, elle lève toujours une
+                exception ou contient une boucle infinie) aura un type de retour never .
+
+        Inatteignable: 
+                Le type never est un sous-type de tous les autres types. Cela signifie
+                que never peut être assigné à n'importe quel autre type, mais aucun type (sauf
+                never lui-même) ne peut être assigné à never .
+
+        Exhaustivité:
+                Il est souvent utilisé pour garantir l'exhaustivité dans les vérifications de
+                type, en particulier avec les unions discriminées.
+
+
+ Pourquoi utiliser never ?
+                Renforce la sécurité du code.
+
+                Oblige à traiter tous les cas (utile dans les switch).
+
+                Permet au compilateur de détecter les erreurs logiques.
+
+ exemples:
+             1. Fonction qui lève toujours une erreur
+             2. Boucle infinie
+             3. Cas impossible dans une union exhaustive 
+

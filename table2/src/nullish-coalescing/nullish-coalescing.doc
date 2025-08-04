@@ -1,0 +1,15 @@
+L’opérateur ?? permet de fournir une valeur par défaut uniquement si la valeur est null ou undefined.
+ *Syntaxe :
+    const resultat = valeur ?? valeurParDefaut;
+        -Si valeur est null ou undefined, on retourne valeurParDefaut.
+        -Sinon, on garde valeur.
+
+Fournir des valeurs par défaut sans écraser des valeurs valides comme 0, "", ou false
+
+Éviter les effets indésirables du ||
+
+Écrire du code plus sûr et plus expressif
+
+L’opérateur ?? en TypeScript est un outil puissant pour écrire
+ du code plus précis et robuste,
+ en distinguant null/undefined des autres valeurs "falsy" comme 0, "", ou false.

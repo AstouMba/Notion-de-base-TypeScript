@@ -1,0 +1,76 @@
+# Classe Générique en TypeScript : Exemple avec `Boîte<T>`
+
+## 1. Définition
+
+En TypeScript, une **classe générique** permet de 
+créer des composants réutilisables capables de fonctionner avec **n'importe quel type**
+sans perdre la vérification de type. 
+Le type est défini de manière dynamique lors de l'utilisation.
+
+## 2. Exemple de code : `Boîte<T>`
+
+```ts
+class Boîte<T> {
+  contenu: T;
+  constructor(contenu: T) {
+    this.contenu = contenu;
+  }
+}
+
+const boîteNombre = new Boîte<number>(42);
+const boîteTexte = new Boîte<string>("Hello");
+```
+
+## 3. Explication
+
+* `class Boîte<T>` : déclaration d'une classe générique avec un paramètre `T`, qui représente un type arbitraire.
+* `contenu: T` : la propriété `contenu` peut être de n'importe quel type, défini au moment de l'instanciation.
+* `constructor(contenu: T)` : le constructeur reçoit un paramètre de type `T` et l'assigne à l'attribut `contenu`.
+
+## 4. Utilisation concrète
+
+```ts
+const boîteNombre = new Boîte<number>(42); // contenu de type number
+const boîteTexte = new Boîte<string>("Hello"); // contenu de type string
+```
+
+Cela permet :
+
+* D'éviter de répéter des classes similaires pour chaque type.
+* De bénéficier de l'autocomplétion et des erreurs de type à la compilation.
+
+## 5. Avantages
+
+* **Flexibilité** : fonctionne avec tous les types (string, number, objets, etc.).
+* **Sécurité** : TypeScript vérifie le type à la compilation.
+* **Lisibilité et réutilisabilité** du code.
+
+## 6. Application pratique
+
+Tu peux utiliser une classe générique pour créer des structures comme :
+
+* Des réponses d'API génériques
+* Des services qui traitent n'importe quel type de données
+* Des utilitaires comme `Boîte`, `Pile<T>`, `Liste<T>`
+
+## 7. Bonus : avec contrainte de type
+
+On peut restreindre les types utilisables avec `extends` :
+
+```ts
+class BoîteAvecId<T extends { id: number }> {
+  contenu: T;
+  constructor(contenu: T) {
+    this.contenu = contenu;
+  }
+}
+
+const b = new BoîteAvecId({ id: 1, nom: "Test" }); // OK
+// const b2 = new BoîteAvecId("test"); // Erreur : string n'a pas de champ 'id'
+```
+
+## 8. Conclusion
+
+Les classes génériques rendent ton code plus puissant, réutilisable et typé. Elles sont très utiles pour les projets de taille moyenne à grande.
+
+>  Astuce : tu peux combiner les génériques avec les interfaces, fonctions ou services TypeScript pour gagner en productivité et précision !

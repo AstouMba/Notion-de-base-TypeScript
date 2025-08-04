@@ -1,0 +1,29 @@
+Exclure des fichiers de transpilation
+   *Fichier index.ts
+C’est un fichier TypeScript normal, qui contient ton code principal.
+   
+    -Exclure un fichier cyble
+        *C’est un autre fichier TypeScript — mais ici, on veut qu’il ne soit PAS compilé.
+
+     -Tout les fichiers dev.ts
+      *.dev.ts = fichier de développement
+C’est un fichier qu’on ne veut pas compiler ni déployer en production.
+Il peut contenir :
+    ~1. Du code pour faire des tests manuels (test.dev.ts)
+    ~2. Du code pour essayer des fonctions, temporairement(debug.dev.ts)
+    ~3. Des données de test(fakeData.dev.ts)
+    ~4. Des scripts utilitaires pour toi, pas pour l’application finale(build.dev.ts)
+C’est comme un brouillon TypeScript personnel qu’on veut ignorer à la compilation.
+
+     -Tout les fichiers .dev.ts de toute repertoire
+    Cela signifie exclure toutes les fichiers qui contient .dev.ts peut importe ou il se trouve 
+
+    -Tout les fichiers de nodes modules
+        Pour exclure les fichiers de node_modules de la transpilation TypeScript,
+        on n’a presque rien à faire, car TypeScript les exclut déjà automatiquement… 
+        mais on peut quand même l’indiquer clairement dans ton tsconfig.json pour éviter toute confusion.
+        Ça évite d’ajouter des fichiers inutiles dans dist/
+
+
+
+

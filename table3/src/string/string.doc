@@ -1,0 +1,20 @@
+Le type string 
+                en TypeScript est utilisé pour représenter des séquences de caractères,
+                c'est-à-dire du texte. Comme en JavaScript, les chaînes de caractères peuvent être
+                délimitées par des guillemets simples ( ' ), des guillemets doubles ( " ), ou des apostrophes
+                inversées (backticks ` ) pour les littéraux de gabarit (template literals).
+
+Caractéristiques:
+                Délimiteurs: 
+                        Les trois types de délimiteurs offrent une flexibilité. Les guillemets
+                        simples et doubles sont interchangeables, tandis que les backticks permettent
+                        l'interpolation de chaînes et les chaînes sur plusieurs lignes.
+
+                Interpolation de chaînes: 
+                        Avec les littéraux de gabarit (backticks), vous pouvez
+                        intégrer des expressions directement dans la chaîne en utilisant la syntaxe
+                        ${expression} . Cela rend la concaténation de chaînes plus lisible et plus concise.
+                Multi-lignes:
+                        Les littéraux de gabarit permettent également de créer des chaînes qui
+                        s'étendent sur plusieurs lignes sans avoir besoin de caractères d'échappement
+                        spéciaux comme \n .

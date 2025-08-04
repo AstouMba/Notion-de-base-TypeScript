@@ -1,0 +1,8 @@
+
+Le spread operator (...) en TypeScript (et JavaScript) permet de 
+ "déplier" (ou "copier")
+ le contenu d’un tableau, 
+ objet,
+ ou chaîne de caractères dans un autre contexte.
+
+Syntaxe de base ...valeur

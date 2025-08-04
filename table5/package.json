@@ -1,0 +1,11 @@
+{
+  "name": "table5",
+  "version": "1.0.0",
+ "scripts": {
+   "build": "tsc",
+  "linguereDev": "ts-node"
+},
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

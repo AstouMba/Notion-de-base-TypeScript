@@ -1,0 +1,5 @@
+La destructuration permet d’extraire
+ des valeurs d’un objet ou d’un tableau
+ et de les assigner à des variables individuelles de manière concise.
+
+Elle rend le code plus lisible, plus court, et plus expressif.

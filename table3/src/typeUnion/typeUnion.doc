@@ -1,0 +1,19 @@
+Les types union en TypeScript permettent de déclarer qu'une variable peut être de
+plusieurs types différents. 
+C'est une fonctionnalité puissante pour gérer des valeurs qui
+peuvent varier en type, offrant une flexibilité tout en maintenant la sécurité des types.
+
+
+Définition:
+        Un type union est créé en utilisant le caractère | (pipe) entre les types possibles. Par
+        exemple, string | number signifie qu'une variable peut être soit une chaîne de
+        caractères, soit un nombre.
+
+Réduction de type (Type Narrowing):
+                Lorsque vous travaillez avec des types union, TypeScript utilise un processus appelé
+                "réduction de type" pour déterminer le type exact d'une variable dans un certain contexte.
+                Cela se fait souvent à l'aide de vérifications de type comme typeof ou instanceof .function printIdAndLength(id: number | string) {
+
+ SYNTAXE:
+            let variable: type1 | type2;
+               

@@ -1,0 +1,2 @@
+extends permet de contraindre un type générique à hériter d’un autre type ou structure.
+

@@ -1,0 +1,10 @@
+En TypeScript, pour copier un objet de type référence (comme un objet ou un tableau), 
+il faut bien comprendre la différence entre :
+
+-copie par référence (alias, c’est le même objet en mémoire):
+    *Tu ne copies pas l'objet, tu crées un alias.
+original et copie pointent vers le même emplacement mémoire.
+
+copie superficielle (shallow copy)
+
+copie profonde (deep copy)

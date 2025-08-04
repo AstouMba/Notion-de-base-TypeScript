@@ -1,0 +1,21 @@
+En TypeScript, il est possible de créer des fonctions qui acceptent un nombre illimité d’arguments.
+C’est utile lorsqu’on ne connaît pas à l’avance combien de valeurs seront fournies.
+
+1. Le mot-clé ... : rest parameters
+TypeScript utilise la syntaxe ... pour dire :
+
+« regroupe tous les arguments restants dans un tableau. »
+
+* Syntaxe de base :
+
+
+function maFonction(...parametres: Type[]) {
+  // parametres est un tableau
+}
+
+
+Le paramètre ...rest doit toujours être le dernier dans la fonction.
+
+TypeScript exige de typer ce tableau pour garantir la sécurité des types.
+
+Les paramètres rest permettent plus de souplesse et de réutilisabilité.

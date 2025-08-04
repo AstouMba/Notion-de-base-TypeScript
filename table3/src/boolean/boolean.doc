@@ -1,0 +1,10 @@
+Le type boolean :
+            En TypeScript est l'un des types primitifs les plus fondamentaux,
+            représentant une valeur logique qui peut être soit true (vrai) soit false (faux). Il est
+            largement utilisé pour le contrôle de flux dans les programmes, comme les conditions
+            if/else et les boucles.
+
+Caractéristiques:
+                Valeurs: Un booléen ne peut avoir que deux valeurs: true ou false .
+                Utilisation: Il est couramment utilisé pour indiquer l'état d'une condition, le succès
+                ou l'échec d'une opération, ou la présence/absence d'une caractéristique.

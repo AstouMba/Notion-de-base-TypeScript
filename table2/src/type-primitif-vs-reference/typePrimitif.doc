@@ -1,0 +1,4 @@
+Les types primitifs sont les types de données de base. 
+Ils représentent une seule valeur simple, comme un nombre, une chaîne de caractères ou un booléen.
+Ils sont immuables, ce qui signifie que leur valeur ne peut pas être modifiée après création (toute "modification" crée une nouvelle copie).
+Et surtout : ils sont copiés par valeur.
